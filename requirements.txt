@@ -1,0 +1,8 @@
+# Swatch MCP Server Dependencies
+# Install with: pip install -r requirements.txt
+
+# Model Context Protocol SDK - enables MCP server functionality
+mcp>=1.0.0
+
+# Date/time utilities - for parsing and formatting dates in queries
+python-dateutil>=2.8.0
